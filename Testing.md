@@ -8,7 +8,7 @@ The usual location for the tests is in `<your-program-module-dir>/tests`. For ex
 
 As mentioned earlier, a test is just a program that verifies the returns of another program. For example, we could have a function `add` and a test for it:
 
-```
+```python
 def add(num1, num2):
     return num1 + num2
 
@@ -28,7 +28,7 @@ But in the last years, `pytest` has been growing in popularity. Mainly because a
 
 Tests can be anywhere in the subdirectories where the command is executed. But in general they will be in `<module>/tests`. To help `pytest` identify which tests to run, the files containing tests need to start with `test_*.py`. And inside them, tests will be groupped in functions, also starting with `test_*`. For example, if we want to test an hypothetic library named `algebra`:
 
-```
+```python
 # file: algebra/tests/test_add.py
 import algebra
 
