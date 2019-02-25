@@ -11,3 +11,22 @@ While pip has been serving well the Python community for the last years, it has 
 While most of the Python ecosystem is not strongly affected by this, in the data world, most projects depend on non-Python dependencies (think of numpy, scipy, pandas...). For this reason, the PyData community has been moving from pip to Anaconda, a package manager designed with this problem in mind.
 
 In practice, this means that if we are developing a Python project related to data engineering, data science... and we want to let users install it easily, we should provide packages for pip and Anaconda.
+
+# pip
+
+There are two main things to do to make a package available for pip:
+- Create a `setup.py` file for our project
+- Upload the package to PyPI.
+
+The file `setup.py` is just a regular Python file that should call `setuptools.setup()` to "register" the information of the Python package. While this is very powerful (as you can run any Python code), it also adds complexity to the packaging system.
+
+Once this file is written, it can be called (with certain parameters) to generate a package with one of the formats supported by pip (think of a zip file with all the required files of our project).
+
+This package can then be uploaded to the Python Package Index (aka Cheese shop), a central repository of Python packages, where pip looks for packages to install by default. An account needs to be created to upload a package to PyPI.
+
+There are several tutorials online on how the whole process works, for example:
+- https://packaging.python.org/tutorials/packaging-projects/
+- https://dzone.com/articles/executable-package-pip-install
+- https://docs.python.org/3/distributing/index.html
+
+# Anaconda
