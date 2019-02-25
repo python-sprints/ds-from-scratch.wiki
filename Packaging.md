@@ -30,3 +30,13 @@ There are several tutorials online on how the whole process works, for example:
 - https://docs.python.org/3/distributing/index.html
 
 # Anaconda
+
+Anaconda makes it easy to install dependencies by using `conda install <some-package>`. This will download a package from the Anaconda Inc repository, and install it locally. Anaconda Inc, the company who developed and maintains conda provides professional support to some of the PyData packages, and they are provided in their distribution.
+
+To let users use `conda` with other packages then what the company supports, the concept of `channel` exists, which is a repository of packages. People can create their own channels and publish their packages there, but `conda-forge` was created as a centralized place of conda packages not officially supported by Anaconda. To install packages from conda-forge, one can simply do `conda install -c conda-forge <some-package>`. Or in general, conda-forge can be added to the settings, so it's always checked when looking for packages.
+
+In this case, `conda-forge` seems like a reasonable place to upload our package, but a custom channel can also be used.
+
+Documentation on how to write a conda recipe and upload a package to conda-forge can be found here:
+- https://conda-forge.org/docs/recipe.html
+- https://conda-forge.org/#add_recipe
