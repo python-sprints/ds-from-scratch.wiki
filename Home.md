@@ -5,5 +5,5 @@ Once you divided in groups, use the wiki page of your topic, for guidance and re
 * Source code
 * [Documentation](Documentation)
 * [Testing](Testing)
-* Continuous Integration
+* [Continuous Integration](Continuous Integration)
 * [Packaging](Packaging)
