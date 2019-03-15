@@ -6,4 +6,4 @@ Once you divided in groups, use the wiki page of your topic, for guidance and re
 * [Documentation](Documentation)
 * [Testing](Testing)
 * Continuous Integration
-* Packaging
+* [Packaging](Packaging)
