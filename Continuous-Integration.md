@@ -7,3 +7,5 @@ Continuous Integration in pratice is implemented with a central repository (reme
 Historically, the build was executed once per day (or few times per day) and it took a decent amout of time (possibly few hours) to complete. Developers checked the build after they integrated their changes to the central repository, and fixed any problems after the central repository build was "broken".
 
 Today, with much faster computational power, the workflow is in general different. Developers don't usually push directly to the central repository, but to a branch, and they open pull requests (a diff from the branch to the central repository managed by platforms like GitHub). This allows for code reviews from other developers, but as important, Continuous Integration systems can run on the branches, and the status of the build can be review **before** the proposed changes are integrated into the central repository. Following this procedure, the central repository build should be green at all time (there are exceptions).
+
+Historically, the most popular CI systems for open source projects were [Jenkins](https://jenkins.io/) and [TravisCI](https://travis-ci.org/).
