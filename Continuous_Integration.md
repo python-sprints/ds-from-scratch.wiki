@@ -8,4 +8,11 @@ Historically, the build was executed once per day (or few times per day) and it 
 
 Today, with much faster computational power, the workflow is in general different. Developers don't usually push directly to the central repository, but to a branch, and they open pull requests (a diff from the branch to the central repository managed by platforms like GitHub). This allows for code reviews from other developers, but as important, Continuous Integration systems can run on the branches, and the status of the build can be review **before** the proposed changes are integrated into the central repository. Following this procedure, the central repository build should be green at all time (there are exceptions).
 
-Historically, the most popular CI systems for open source projects were [Jenkins](https://jenkins.io/) and [TravisCI](https://travis-ci.org/).
+Historically, the most popular CI systems for open source projects were [Jenkins](https://jenkins.io/) and [TravisCI](https://travis-ci.org/). While still popular, in this sprint is recommended to use [Azure pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/) from Microsoft. Azure pipelines provides more computational power in the CI servers for open source projects, and is also able to build and test the package in the three main operating systems (Linux, Windows and MacOS).
+
+The CI should be responsible for:
+- Running the tests
+- Linting the code (validating the good code practices like PEP-8 with packages like `pylint` or `flake8`)
+- Running the benchmarks
+- Building the docs (or simply validate that nothing is broken when building)
+- Anything else that can be automated
